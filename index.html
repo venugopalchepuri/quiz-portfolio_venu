@@ -3,15 +3,51 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Venugopal Chepuri - National Quiz Champion</title>
+  <title>Quiz Achievements & Portfolio | Venugopal Chepuri</title>
   
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Official achievements portfolio of Venugopal Chepuri, National-Level Quiz Champion. Showcase of major quiz podium finishes across India." />
+  <meta name="keywords" content="Venugopal Chepuri achievements, quiz winnings, national quiz champion, Tata Crucible, FIT India Quiz, Indian Navy THINQ, Quiz on the Beach" />
+  <meta name="author" content="Venugopal Chepuri" />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Quiz Achievements & Portfolio | Venugopal Chepuri" />
+  <meta property="og:description" content="Showcase of national quiz accolades, cash prizes, and competitive history across major arenas in India." />
+  <meta property="og:image" content="assets/images/image00223.jpeg" />
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="style.css" />
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
+  <!-- Preloader Splash Screen -->
+  <div id="splash-screen" class="splash-screen" role="dialog" aria-modal="true">
+    <script>
+      if (sessionStorage.getItem("splashScreenShown")) {
+        document.getElementById("splash-screen").style.display = "none";
+      }
+    </script>
+    <div class="splash-content">
+      <div class="splash-logo">
+        <span class="gold-shield">🏆</span>
+        <h1 class="splash-title">VENUGOPAL <span class="gold-text">CHEPURI</span></h1>
+        <p class="splash-subtitle">National Quiz Champion</p>
+      </div>
+      <div class="splash-loader-container">
+        <div class="splash-progress-bar">
+          <div class="splash-progress-fill"></div>
+        </div>
+        <div class="splash-counter">0%</div>
+        <p class="splash-quote">"Every answer was a step closer."</p>
+      </div>
+    </div>
+  </div>
+
   <!-- Animated Background Orbs -->
   <div class="bg-orbs">
     <div class="orb orb-1"></div>
@@ -19,609 +55,78 @@
     <div class="orb orb-3"></div>
   </div>
 
-  <!-- Floating Navigation -->
-  <nav class="floating-nav">
-    <button class="nav-btn active-tab" onclick="showTab('home')">Home</button>
-    <button class="nav-btn" onclick="showTab('winnings')">Winnings</button>
-    <button class="nav-btn" onclick="showTab('certificates')">Certificates</button>
-    <button class="nav-btn" onclick="showTab('streamings')">Streamings</button>
-    <button class="nav-btn" onclick="showTab('clippings')">Clippings</button>
-  </nav>
-  
-  <!-- Hero Section (Home Tab) -->
-  <section id="home" class="tab-content active hero-section">
-    <div class="hero-content">
-      <div class="badge">🏆 Welcome to the Portal</div>
-      <h1 class="hero-title">Venugopal<br><span class="highlight">Chepuri</span></h1>
-      <p class="hero-subtitle">National Quiz Champion & Knowledge Enthusiast</p>
-      <button class="primary-btn" onclick="showTab('winnings')">Explore My Journey</button>
-    </div>
-  </section>
-
-  <main class="content-wrapper">
-    <!-- Quiz Winnings -->
-    <div class="tab-content" id="winnings">
-      <div class="section-header">
-        <h2>Quiz Winnings</h2>
-        <p>A collection of my greatest victories</p>
-      </div>
-      <div class="bento-grid">
-        <div class="card achievement-card">
-          <h3>🏅 INDIAN NAVY THINQ QUIZ WITH NAVY Chief</h3>
-          <img src="images/image00223.jpeg" alt="Navy Quiz" class="cert-img" />
-          <p><strong>Date:</strong> November 2022</p>
-          <p><strong>Organizer:</strong> Indian Navy (THINQ Quiz)</p>
-          <p>
-            INDIAN Navy conducted the THINQ quiz on INS VIKRAMADITYA. Nearly 20,000 teams participated across India.
-            We qualified to the top 16 and secured the <strong>5th position nationally</strong>. Received the Navy Crest and met the Navy Chief.
-          </p>
-          <p><strong>Prize:</strong> Honour, electronic gadgets, goodies, a 10-day trip worth ₹10 lakh & one day sail in Arabian Sea.</p>
-        </div>
-
-        <div class="card achievement-card">
-          <h3>🥈 FIT INDIA QUIZ 2022 – State Runner-Up</h3>
-          <img src="images/FIT INDIA.jpeg" alt="FIT India Quiz" class="cert-img">
-          <p><strong>Organizer:</strong> FIT India & Ministry of Sports</p>
-          <p>After 2 months of intense prep, we became <strong>state semifinal winners</strong> and tied in the finals. We received a cash prize of ₹1,10,000.</p>
-        </div>
-        <div class="card achievement-card">
-          <h3>🏅 QUIZ ON THE BEACH - National 2nd Position</h3>
-          <img src="images/IMG_20230405_141859_796.jpg" alt="Manipal Quiz" class="cert-img" />
-          <p><strong>Date:</strong> January 2023</p>
-          <p><strong>Organizer:</strong> Manipal Institute of Technology</p>
-          <p>
-            "Quiz on the Beach" had 3 rounds: online prelims, offline round at MAHE BLR, and national finals at <strong>Malpe Beach</strong>, Udupi.
-            We beat 10 strong teams and <strong>secured 2nd place nationally</strong>.
-          </p>
-          <p><strong>Prize:</strong> ₹80,000 cash prize and a scholarship in MIT.</p>
-        </div>
-        <div class="card achievement-card">
-          <h3>🥉 TATA CRUCIBLE CAMPUS QUIZ – Zonal 3rd</h3>
-          <img src="images/tata.jpg" alt="TATA Crucible" class="cert-img">
-          <p><strong>Organizer:</strong> TATA</p>
-          <p>3rd position out of 3 lakh students. Youngest finalist. Represented Bennett at Chitkara University finals.</p>
-        </div>
+  <!-- Premium Sticky Header Navigation -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="nav-brand" aria-label="Venugopal Chepuri Homepage">
+        VENUGOPAL <span>CHEPURI</span>
+      </a>
       
-        <div class="card achievement-card">
-          <h3>🥈 SPEED QUIZ – Runner-Up</h3>
-          <img src="images/Speedquiz.jpg" alt="Speed Quiz" class="cert-img">
-          <p><strong>Organizer:</strong> Bharat Petroleum & The Hindu</p>
-          <p>Secured 2nd place in 7th grade. This quiz ignited my love for quizzing!</p>
-        </div>
+      <button class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
       
-        <div class="card achievement-card">
-          <h3>🥇 India Today Young Masters Quiz – National Winner</h3>
-          <img src="images/youngmasters.jpg" alt="India Today Young Masters Quiz" class="cert-img">
-          <p><strong>Organizer:</strong> India Today & Amrita Vishwa Vidyapeetham</p>
-          <p>After 6 intense rounds, we won 1st place nationally. Prizes included ₹50,000 worth robotics kits, 75% scholarship, gadgets & goodies.</p>
-        </div>
-      
-        <div class="card achievement-card">
-          <h3>🥇 ESAF Balajyothi Quiz – National Winner</h3>
-          <img src="images/esaf1st.jpg" alt="ESAF Quiz" class="cert-img">
-          <p><strong>Organizer:</strong> ESAF Bank</p>
-          <p>Won the national finals after 5 tough rounds. Prize: ₹15,000.</p>
-        </div>
-      
-        <div class="card achievement-card">
-          <h3>🥇 SPECTRA 2K24 – Winner</h3>
-          <img src="images/ipem.jpeg" alt="Spectra 2K24" class="cert-img">
-          <p><strong>Organizer:</strong> IPEM Group of Institutions</p>
-          <p>1st place at SPECTRA 2K24 – Flagship fest quiz, emerged as champions after 4 rounds.</p>
-        </div>
-        <div class="card achievement-card">
-          <h3>🥉 COGNICIOUN 2025 – National 3rd</h3>
-          <img src="images/bimtech.jpeg" alt="Cognicioun 2025" class="cert-img">
-          <p><strong>Organizer:</strong> BIMTECH</p>
-          <p>Secured 3rd position out of 20,000+ teams in PAN-India Cognicioun’25 Championship.</p>
-        </div>
-        <div class="card achievement-card">
-          <h3>🏆 MIQ – National Semi-Finalist</h3>
-          <img src="images/MIQ.jpg" alt="MIQ" class="cert-img">
-          <p><strong>Organizer:</strong> MAHE, BLR</p>
-          <p>Advanced through prelims and zonals to reach the nationals.</p>
-        </div>
-      
-        <div class="card achievement-card">
-          <h3>🥉 Quiz on the Beach – Cluster 3rd</h3>
-          <img src="images/qotb3rd.jpg" alt="Quiz on the Beach" class="cert-img">
-          <p><strong>Organizer:</strong> TAPMI Manipal</p>
-          <p>3rd place in Cluster Final. Youngest team to qualify, competed against top corporate minds.</p>
-        </div>
-      
-        <div class="card achievement-card">
-          <h3>🎖 Defence Quiz – Rank 89 Nationwide</h3>
-          <img src="images/defense.jpeg" alt="Defence Quiz" class="cert-img">
-          <p><strong>Organizer:</strong> MyGov & Ministry of Defence</p>
-          <p>Secured 89th position out of 92,000 participants for Republic Day 2025 quiz series.</p>
-        </div>
-        <div class="card achievement-card">
-          <h3>🎯 UDYAM – National 4th Place</h3>
-          <img src="images/iiml.jpeg" alt="UDYAM Quiz" class="cert-img">
-          <p><strong>Organizer:</strong> IIM Lucknow</p>
-          <p>First quiz at Bennett University. Secured 4th place nationally among top institutions.</p>
-        </div>
-      
-        <div class="card achievement-card">
-          <h3>🏅 UNMUTE Business Quiz – National 4th</h3>
-          <img src="images/unmute.jpeg" alt="Unmute Business Quiz" class="cert-img">
-          <p><strong>Organizer:</strong> Masters Union</p>
-          <p>4th place in Quizz-O-Mania with 2000+ teams. Part of an international business fest!</p>
-        </div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active">Achievements</a></li>
+        <li><a href="certificates.html" class="nav-link">Certificates</a></li>
+        <li><a href="streamings.html" class="nav-link">Streamings</a></li>
+        <li><a href="press.html" class="nav-link">Press</a></li>
+      </ul>
+    </nav>
+  </header>
 
-        <div class="card achievement-card">
-          <h3>🏅 JAI HIND QUIZ </h3>
-          <img src="images/ccf.jpg" alt="CCF Quiz" class="cert-img" />
-          <p><strong>Date:</strong> AUGUST 2021</p>
-          <p><strong>Organizer:</strong> Chennai Citizens forum and BJP thinkers cell</p>
-          <p>
-            CCF and BJP thinkers cell conducted this quiz and received the prize of honour from central minister L Murugan <strong>Chennai</strong>,.
-            We beat 10 strong teams and <strong>secured 1st place nationally</strong>.
-          </p>
-          <p><strong>Prize:</strong> ₹20,000 cash prize</p>
-        </div>
-      </div>
-      </div>
-      <!-- Additional Quiz Winnings -->
-      <div class="bento-grid">
-
-  <div class="card achievement-card">
-    <h3>🥈 LEAP Academy Quiz – National 2nd</h3>
-    <img src="images/leapacademy.jpg" alt="LEAP Academy Quiz" class="cert-img">
-    <p><strong>Organizer:</strong> Leap Academy</p>
-    <p>Won national 2nd place, received an Amazon Kindle, goodies, and access to premium courses. Competed against 100+ teams.</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥇 Raahat – National 1st</h3>
-    <img src="images/raahat.jpg" alt="Raahat" class="cert-img">
-    <p><strong>Organizer:</strong> AEC</p>
-    <p>Won the national quiz and earned the title of 1st National School Quizzer. An unforgettable experience!</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥇 Quizzingly Yours – National Champion</h3>
-    <img src="images/1645568022_new-project-6.jpg" alt="Quizzingly Yours" class="cert-img">
-    <p><strong>Organizer:</strong> Sunday Classics</p>
-    <p>Won the national finals and featured on TV. A huge milestone in my quizzing journey.</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥈 Golden Jubilee Marine Quest – 2nd Place</h3>
-    <img src="images/marinequiz.jpg" alt="Marine Quest" class="cert-img">
-    <p><strong>Organizer:</strong> MPEDA</p>
-    <p>Secured monthly 2nd winner status in this prestigious marine-themed competition.</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥉 QUIZ-WIZ – National 3rd</h3>
-    <img src="images/avit.jpg" alt="Quiz Wiz" class="cert-img">
-    <p><strong>Organizer:</strong> AVIT</p>
-    <p>After 4 intense rounds, secured national 3rd place and won a cash prize. One of the toughest battles yet!</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥈 QUIZZON – National 2nd</h3>
-    <img src="images/quizon.jpg" alt="Quizzon" class="cert-img">
-    <p><strong>Organizer:</strong> KQA</p>
-    <p>Placed 2nd nationally, competed with some of the brightest minds in the country.</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥉 AWWAL NUMBER – 3rd Place</h3>
-    <img src="images/awwal.jpg" alt="AWWAL Number" class="cert-img">
-    <p><strong>Organizer:</strong> Infinitus</p>
-    <p>Earned 3rd place, gained valuable experience and goodies from this event.</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🏆 QUIZ’O’PHORIA – Champions</h3>
-    <img src="images/lexicon.jpg" alt="Quizophoria" class="cert-img">
-    <p><strong>Organizer:</strong> Lexicon Institute of Technology</p>
-    <p>Won the first ever online national quiz with a huge margin!</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥈 WWF Zonal Quiz – Zonal 2nd</h3>
-    <img src="images/wwf.jpg" alt="WWF Quiz" class="cert-img">
-    <p><strong>Organizer:</strong> WWF</p>
-    <p>Secured 2nd place in a national wildlife quiz and won goodies + a trip to a national park!</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥇 Independence Day Quiz – 1st Place</h3>
-    <img src="images/buisness linque.jpg" alt="Independence Day Quiz" class="cert-img">
-    <p><strong>Organizer:</strong> Business Clinque</p>
-    <p>Achieved 1st place in a national-level Independence Day quiz challenge.</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥉 ESAF 2023 – National 3rd</h3>
-    <img src="images/esaf22.jpg" alt="ESAF 2023" class="cert-img">
-    <p><strong>Organizer:</strong> ESAF</p>
-    <p>Finished 3rd nationally in the ESAF 2023 quiz edition.</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🏆 SYNAPSE – Champion</h3>
-    <img src="images/synapse.jpg" alt="Synapse" class="cert-img">
-    <p><strong>Organizer:</strong> Dambaru & Synapse</p>
-    <p>Champion of the SYNAPSE National Quiz Series – a thrilling journey!</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥇 INDIA TODAY Advantage Champs – National 1st</h3>
-    <img src="images/advantage champs.jpg" alt="India Today Advantage Champs" class="cert-img">
-    <p><strong>Organizer:</strong> India Today</p>
-    <p>Earned the 1st position across India, representing my region with pride.</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥈 World Environment Quiz – National 2nd</h3>
-    <img src="images/environment quiz.jpg" alt="World Environment Quiz" class="cert-img">
-    <p><strong>Organizer:</strong> Science Gallery & BeST</p>
-    <p>Won 2nd place nationally in this prestigious environment-focused competition.</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🏆 QOTB – Winners</h3>
-    <img src="images/qotb blr.jpg" alt="QOTB" class="cert-img">
-    <p><strong>Organizer:</strong> TAPMI</p>
-    <p>Secured 1st place in “Quiz on the Beach”. Battled top teams across India at Malpe Beach.</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥈 LOKSATTA PRASHNOTRI – National 2nd</h3>
-    <img src="images/nss.jpg" alt="Loksatta Prashnotri" class="cert-img">
-    <p><strong>Organizer:</strong> JSK & NSS</p>
-    <p>2nd nationally in this school-level knowledge fest across states.</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🏅 INDIA QUIZ CHAMPIONSHIP – National 5th</h3>
-    <img src="images/iqc.jpg" alt="India Quiz Championship" class="cert-img">
-    <p><strong>Organizer:</strong> Sapna House, Vedantu, Education First</p>
-    <p>Placed 5th among 20,000+ teams across the country!</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🎯 TCS IT WIZ – Quarter Finalist</h3>
-    <img src="images/IMG-20250417-WA0070.jpg" alt="TCS IT WIZ" class="cert-img">
-    <p><strong>Organizer:</strong> TCS</p>
-    <p>Advanced to the quarter-finals of India's top IT quiz competition.</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥇 Kurukshetra – National Winner</h3>
-    <img src="images/kurukshetra.jpg" alt="Kurukshetra Quiz" class="cert-img">
-    <p><strong>Organizer:</strong> Lions Club & Manapparum</p>
-    <p>Won 1st place at Kurukshetra 2024 against 70+ teams.</p>
-  </div>
-
-  <div class="card achievement-card">
-    <h3>🥇 Fly High Talent Test – National 1st</h3>
-    <img src="images/toa.jpg" alt="Fly High Quiz" class="cert-img">
-    <p><strong>Organizer:</strong> Tangent Online Academy</p>
-    <p>Won the national quiz and earned scholarship opportunities through the test.</p>
-  </div>
-  <!-- New Quiz Winnings -->
-
-<div class="card achievement-card">
-  <h3>🥈 BIO QUIZ – North Zonal 2nd</h3>
-  <img src="images/IMG-20250417-WA0069.jpg" alt="BIO Quiz" class="cert-img" />
-  <p><strong>Organizer:</strong> BIO SUMMIT & Bengaluru Tech Summit</p>
-  <p>Nearly beaten 1,00,000 participants and secured <strong>2nd position in North Zone</strong>.</p>
-</div>
-
-<div class="card achievement-card">
-  <h3>🏅 WWF Quiz – 5th Place</h3>
-  <img src="images/IMG-20250417-WA0071.jpg" alt="WWF Quiz" class="cert-img" />
-  <p><strong>Organizer:</strong> WWF</p>
-  <p>My first quiz win back in 6th grade! Received amazing goodies from Britannica and WWF.</p>
-</div>
-
-<div class="card achievement-card">
-  <h3>🏅 THINQ Quiz</h3>
-  <img src="images/IMG-20250417-WA0068.jpg" alt="THINQ Quiz" class="cert-img" />
-  <p><strong>Organizer:</strong> Indian Navy</p>
-  <p>Participated in the national-level THINQ Quiz conducted by the Indian Navy. A proud moment in my quizzing journey.</p>
-</div>
-
-
-</div>
-
+  <!-- Main Content Area -->
+  <main class="main-container">
+    <div class="section-header">
+      <h1>Quiz <span class="gradient-text">Achievements</span></h1>
+      <p>A comprehensive record of competitive excellence across school, collegiate, and open national arenas.</p>
     </div>
 
-    <!-- Quiz Certificates -->
-    <div class="tab-content" id="certificates">
-      <div class="section-header">
-        <h2>📜 Quiz Certificates</h2>
-        <p>Showcasing all the certificates I earned during various quiz competitions.</p>
-      </div>
-      <div class="bento-grid">
-        <div class="card"><img src="certificates/IMG-20241205-WA0059.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/IMG-20250417-WA0066.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/IMG-20250417-WA0067.jpg" class="cert-img" /></div>
+    <!-- Tier 1: Featured Triumphs -->
+    <div class="tier-header">Featured Triumphs</div>
+    <section class="bento-grid featured-grid" aria-label="Featured Quiz Achievements">
+      <!-- Dynamically generated signature cards -->
+    </section>
 
-        <!-- Images (JPG/PNG) -->
-        <div class="card"><img src="certificates/IMG20220409114539.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/IMG20220409114645.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/IMG20220409114658 (1).jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/IMG20220409115040 (1).jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/IMG20241016100934.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/AU15-35IW-PYWK-64UB.png" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/certi.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/Certificate. (1).png" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/Copy of 29_Venugopal chepuri.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/Copy of Venugopal Chepuri (2).jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/Copy of Venugopal Chepuri.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/IMG_20220409_120607.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/IMG20220409114958.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/IMG20220409115111.jpg" class="cert-img" /></div>
-    
+    <!-- Tier 2: National & Collegiate Arena -->
+    <div class="tier-header">National & Collegiate Arena</div>
+    <section class="bento-grid standard-grid" aria-label="National and Collegiate Quiz Achievements">
+      <!-- Dynamically generated podium cards -->
+    </section>
 
-        <!-- Images (JPG/PNG) -->
-        <div class="card"><img src="certificates/certificate2/tp 16_Page_02.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/Venu Gopal Chepuri.png" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/VENU GOPAL CHEPURI443.jpeg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/Venugopal chepuri - Excellence.png" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/Venugopal Chepuri.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/certificate2/Venugopal_Chepuri.png" class="cert-img" /></div>
-        <!-- JPG -->
-        <div class="card">
-          <img src="certificates/10.1Chepuri Venugopal.jpg" class="cert-img" />
-        </div>
-      
-        <!-- PNG -->
-        <div class="card">
-          <img src="certificates/IMG_20220409_120630 (1).jpg" class="cert-img" />
-        </div>
-      
-        <!-- JPG -->
-        <div class="card">
-          <img src="certificates/Copy of Chepuri Venugopal.jpg" class="cert-img" />
-        </div>
-      
-        <!-- PNG -->
-        <div class="card">
-          <img src="certificates/Copy of Venugopal chepuri (1).jpg" class="cert-img" />
-        </div>
-      
-        <!-- JPG -->
-        <div class="card">
-          <img src="certificates/Cream and Teal Border Certificate of Recognition.png" class="cert-img" />
-        </div>
-      
-        <!-- PDF -->
-        <div class="card">
-          <embed src="certificates/Guest Quizmaster_Venugopal CH.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" />
-        </div>
-      
-        <!-- PDF -->
-        <div class="card">
-          <embed src="certificates/certificates .pdf" type="application/pdf" width="100%" height="500px" class="cert-img" />
-        </div>
-      
-        <!-- JPG -->
-        <div class="card">
-          <img src="certificates/IMG_20220409_120557.jpg" class="cert-img" />
-        </div>
-      
-        <!-- PDF -->
-        <div class="card">
-          <embed src="certificates/certificate (1).pdf" type="application/pdf" width="100%" height="500px" class="cert-img" />
-        </div>
-      
-        <!-- PNG -->
-        <div class="card">
-          <img src="certificates/IMG_20220409_120622.jpg" class="cert-img" />
-        </div>
-
-        <!-- PDF Certificate Cards -->
-        <div class="card">
-          <embed src="certificates/pcra (1).pdf" type="application/pdf" width="100%" height="500px" class="cert-img" />
-        </div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Certificate for Venu Gopal chepuri for _INDIA _ The Republic QUIZ_.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Certificate for Venugopal chepuri  for _National   Level  NSS _ E -..._.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Certificate for Venugopal chepuri for _AJK College of Arts and Sci..._.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Certificate for Venugopal chepuri for _KPR COLLEGE OF ARTS SCIENCE..._.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Certificate for Venugopal chepuri for _Quiz competition Feedback form_.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-      
-        <div class="card"><embed src="certificates/certificate2/pdfs/Certificate for Venugopal chepuri for _Test Your General Knowledge..._.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Certificate for Venugopal chepuri for _Vidya Hut All India Online ..._ (1).pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Certificate for Venugopal chepuri for _Vidya Hut All India Online ..._.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/certificate.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Ch. Venugopal Participation Certificate For Atulya Deccan!.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-      
-        <div class="card"><embed src="certificates/certificate2/pdfs/Chepuri venugopal  Certificate.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Copy of venugopal chepuri.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/herhonor quiz .pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/india today certificate.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/IndicaCert_Venugopal Chepuri.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-      
-        <div class="card"><embed src="certificates/certificate2/pdfs/mind wars.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/monty quiz by iim.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/RDQ-1407132128.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/The Good Quiz Participation certificate (1).pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Venu Gopal chepuri _Certificate.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-      
-        <div class="card"><embed src="certificates/certificate2/pdfs/VENU GOPAL CHEPURI Inside India Certificate.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/venu gopal chepuri.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/venu gopal.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Venugopal ch.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Venugopal chepuri  Certificate.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-      
-        <div class="card"><embed src="certificates/certificate2/pdfs/Venugopal chepuri (1).pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Venugopal Chepuri (2).pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Venugopal Chepuri Certificate (1).pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/VENUGOPAL CHEPURI Certificate (2).pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/VENUGOPAL Chepuri Participation Certificate For Atulya Virasat!.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-      
-        <div class="card"><embed src="certificates/certificate2/pdfs/Venugopal chepuri Participation Certificate.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Venugopal chepuri.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Venugopal ChepuriCHQ - Certificate (Preliminary Round)455.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-        <div class="card"><embed src="certificates/certificate2/pdfs/Venugopal south.pdf" type="application/pdf" width="100%" height="500px" class="cert-img" /></div>
-      
-        <!-- JPG Certificate Cards -->
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0040.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0041.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0042.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0043.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0044.jpg" class="cert-img" /></div>
-      
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0045.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0046.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0047.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0048.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0049.jpg" class="cert-img" /></div>
-      
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0050.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0051.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0052.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0053.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0054.jpg" class="cert-img" /></div>
-      
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0055.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0056.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0057.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0058.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0059.jpg" class="cert-img" /></div>
-      
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0060.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0061.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0062.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0063.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/mygov/IMG-20250417-WA0064.jpg" class="cert-img" /></div>
-
-        <!-- JPG Certificate Cards -->
-        <div class="card"><img src="certificates/unstop/asian paints.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/bits mesra.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/bits2.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/csi.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/d2c.jpg" class="cert-img" /></div>
-      
-        <div class="card"><img src="certificates/unstop/darpan.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/dtu main.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/dtu.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/iift.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/iim banglore.jpg" class="cert-img" /></div>
-      
-        <div class="card"><img src="certificates/unstop/iim lucknow.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/iim mumbai.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/iit dharwad.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/inquizzard.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/iaaa.jpg" class="cert-img" /></div>
-      
-        <div class="card"><img src="certificates/unstop/inquizzard.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/naruto.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/nitraipur.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/qcf.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/qotb.jpg" class="cert-img" /></div>
-      
-        <div class="card"><img src="certificates/unstop/sp jain.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/ssc.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/tcs.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/udyam national finals.jpg" class="cert-img" /></div>
-        <div class="card"><img src="certificates/unstop/Xavier.jpg" class="cert-img" /></div>
-
-      </div>
-      
-      
-      
-    </div>
-    <div id="streamings" class="tab-content">
-      <div class="section-header">
-        <h2>🎥 Quiz Streamings</h2>
-        <p>Do watch my quizzing rounds – they are TV rounds and live streamings 📺</p>
-      </div>
-      <div class="bento-grid">
-    
-        <div class="quiz-card">
-          <h3>🏆 Tata Crucible Campus Quiz</h3>
-          <iframe src="https://www.youtube.com/embed/kJp78cZkMgc" frameborder="0" allowfullscreen></iframe>
-        </div>
-        <div class="quiz-card">
-          <h3>🏆 Thinq quiz Intro Video</h3>
-          <iframe src="https://www.youtube.com/embed/inUYrEwn28I" frameborder="0" allowfullscreen></iframe>
-        </div>
-    
-        <div class="quiz-card">
-          <h3>💻 TCS IT WIZ – Quarter Finals</h3>
-          <a href="https://www.instagram.com/tv/CXjC9aPrThS" target="_blank" class="watch-button">📺 Watch on Instagram</a>
-        </div>
-    
-        <div class="quiz-card">
-          <h3>🇮🇳 Indian Quiz Championship Finals</h3>
-          <iframe src="https://www.youtube.com/embed/b8E70YBMZgw" frameborder="0" allowfullscreen></iframe>
-        </div>
-    
-        <div class="quiz-card">
-          <h3>🌊 Quiz on the Beach – National Finals</h3>
-          <iframe src="https://www.youtube.com/embed/MgmJX6hL4-Y" frameborder="0" allowfullscreen></iframe>
-        </div>
-    
-        <div class="quiz-card">
-          <h3>💪 FIT India Quiz – Semi Finals</h3>
-          <iframe src="https://www.youtube.com/embed/iJgvxluOqPU" frameborder="0" allowfullscreen></iframe>
-        </div>
-    
-        <div class="quiz-card">
-          <h3>🏁 FIT India Quiz – Grand Finale</h3>
-          <iframe src="https://www.youtube.com/embed/OOLJKQGy4rE" frameborder="0" allowfullscreen></iframe>
-        </div>
-    
-        <div class="quiz-card">
-          <h3>🎯 QUIZZON – National Finals</h3>
-          <iframe src="https://www.youtube.com/embed/l1BQvKJoGMg" frameborder="0" allowfullscreen></iframe>
-        </div>
-    
-      </div>
-    </div>
-    
-      
-    </div>
-    <!-- Paper Clippings -->
-    <div id="clippings" class="tab-content">
-      <div class="section-header">
-        <h2>🗞️ Paper Clippings</h2>
-        <p>Newspapers, features & media articles showcasing my quiz journey</p>
-      </div>
-      <div class="bento-grid clipping-grid">
-        <div class="clipping-card">
-          <img src="paper-clips/hindu young masters.jpg" alt="Clipping 1" />
-          <p class="caption">The Hindu – National Quiz Winners</p>
-        </div>
-        <div class="clipping-card">
-          <img src="paper-clips/telegraph national.jpg" alt="Clipping 2" />
-          <p class="caption">The Telegraph National paper</p>
-        </div>
-        <div class="clipping-card">
-          <img src="paper-clips/hindu Bpcl.jpg" alt="Clipping 2" />
-          <p class="caption">The Hindu</p>
-        </div>
-        <div class="clipping-card">
-          <img src="paper-clips/BU tcs.jpeg" alt="Clipping 2" />
-          <p class="caption">University Publication</p>
-        </div>
-        <div class="clipping-card">
-          <img src="paper-clips/fit india off.jpg" alt="Clipping 2" />
-          <p class="caption">Fit India</p>
-        </div>
-        <!-- Add more clipping-card blocks as needed -->
-      </div>
-    </div>
-    
-
-    <!-- Quiz Experience -->
-    <div class="tab-content" id="experience">
-      <div id="winnings" class="tab-content fade-in">...</div>
-<div id="certificates" class="tab-content fade-in">...</div>
-
-      <h2>💡 Quiz Experience</h2>
-      <p>I’ve traveled across states, battled with top minds, and grown with each quiz. Every round has been a step in my journey!</p>
-    </div>
   </main>
 
-  <script src="script.js"></script>
+  <!-- Premium Footer -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">VENUGOPAL <span>CHEPURI</span></div>
+      <ul class="footer-links">
+        <li><a href="index.html">Achievements</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="streamings.html">Streamings</a></li>
+        <li><a href="press.html">Press</a></li>
+      </ul>
+      <div class="footer-copy">
+        &copy; 2026 Venugopal Chepuri. All rights reserved. Professional Portfolio & National Quiz Champion Profile.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dynamic Achievement Details Modal -->
+  <div id="achievement-modal" class="achievement-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">✕</button>
+      <div class="modal-body-content">
+        <!-- Dynamically injected layout -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
