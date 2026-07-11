@@ -2,6 +2,132 @@
 
 const achievements = [
   {
+  "title": "UDYAM Insight Business Quiz",
+  "organizer": "IIM Lucknow Noida Campus",
+  "result": "National 4th",
+  "stat": "National Top 5",
+  "tier": "podium",
+  "alt": "Representing Bennett University at the UDYAM Insight Business Quiz finals hosted by IIM Lucknow Noida Campus",
+  "desc": "Represented Bennett University at the UDYAM Insight Business Quiz hosted by IIM Lucknow Noida Campus and secured National 4th. Progressed through three challenging rounds to finish among the National Top 5 as the youngest team in the finals, competing against leading institutions including IIM Lucknow and Delhi University colleges.",
+  "images": [
+    "assets/images/iim lucknow quiz-1.jpg"
+  ],
+  "category": "National",
+  "mode": "Offline",
+  "year": "2024",
+  "rank": "National 4th",
+  "prize": "5,000",
+  "teams": "500"
+  },
+  {
+  "title": "IOCL R&D Labs National Quiz 2025",
+  "organizer": "Indian Oil Corporation Limited R&D",
+  "result": "National 4th",
+  "stat": "National Top 4",
+  "tier": "podium",
+  "alt": "Representing Bennett University at the IOCL R&D Labs National Quiz 2025",
+  "desc": "Secured National 4th at the IOCL R&D Labs National Quiz 2025 while competing against participants from across India. Marking a first attempt in this domain, the achievement also brought national recognition, exclusive rewards, and an internship interview opportunity with IOCL R&D Labs.",
+  "images": [
+    "assets/images/iocl_quiz.jpg"
+  ],
+  "category": "National",
+  "mode": "Offline",
+  "year": "2025",
+  "rank": "National 4th",
+  "prize": "10,000",
+  "teams": "300+"
+  },
+  {
+  "title": "3TQ – 3 Techies Quiz (Edition 1)",
+  "organizer": "3 Techies Banter (3TB)",
+  "result": "National Runner-Up",
+  "stat": "National Top 2",
+  "tier": "podium",
+  "alt": "Competing in the finals of the 3TQ – 3 Techies Quiz and finishing as National Runner-Up",
+  "desc": "Secured National Runner-Up at the 3TQ – 3 Techies Quiz (Edition 1), a nationwide solo technology quiz for UG and PG students. Battled through online prelims, qualified via the wildcard round, and excelled in buzzer-based finals covering computer science, startups, products, and emerging technology.",
+  "images": [
+    "assets/images/3tq_quiz.jpg"
+  ],
+  "category": "National",
+  "mode": "Online",
+  "year": "2025",
+  "rank": "National Runner-Up",
+  "prize": "15,000",
+  "teams": "300"
+  },
+  {
+  "title": "Adani Global Indology Conclave Quiz",
+  "organizer": "Adani Group",
+  "result": "Global Rank 4",
+  "stat": "Top 4 • 1.4L+ Participants",
+  "tier": "signature",
+  "alt": "Receiving recognition at the Adani Global Indology Conclave after securing Global Rank 4",
+  "desc": "Secured Global Rank 4 among 1.4 lakh+ participants worldwide at the Adani Global Indology Conclave Quiz. Selected as one of only 10 global finalists invited to Shantigram for a four-day conclave, where I represented Bennett University as one of the youngest finalists while competing alongside UPSC aspirants, postgraduates, and PhD scholars.",
+  "images": [
+    "assets/images/adani pic cash.jpeg"
+  ],
+  "category": "International",
+  "mode": "Offline",
+  "year": "2025",
+  "rank": "Global Rank 4",
+  "prize": "20,000",
+  "teams": "1,40,000+"
+  },
+  {
+  "title": "2nd Bharatiya Youth Parliament 2026 – National Quiz Competition",
+  "organizer": "Bharatiya Youth Parliament",
+  "result": "National Winner",
+  "stat": "Champion • 5,000 Participants",
+  "tier": "signature",
+  "alt": "Receiving the National Winner award at the 2nd Bharatiya Youth Parliament 2026 Quiz Competition from Union Minister Smriti Irani",
+  "desc": "Crowned National Champion at the 2nd Bharatiya Youth Parliament 2026 Quiz Competition, outperforming nearly 5,000 participants from universities across India. The victory was celebrated at Talkatora Stadium, New Delhi, where I received the National Winner award from Hon'ble Union Minister Smt. Smriti Irani, marking one of the most prestigious milestones of my quizzing journey.",
+  "images": [
+    "assets/images/stage cheque pic.jpeg"
+  ],
+  "category": "National",
+  "mode": "Offline",
+  "year": "2026",
+  "rank": "National Winner (1st)",
+  "prize": "51,000",
+  "teams": "50,000"
+  },
+  {
+  "title": "Finxcelrate – National Finance Case Study Quiz",
+  "organizer": "IIT Jammu (Udyam Utsav 2026)",
+  "result": "National Runner-Up",
+  "stat": "National Top 2",
+  "tier": "signature",
+  "alt": "Representing Bennett University at the Finxcelrate National Finance Case Study Quiz finals at IIT Jammu",
+  "desc": "Secured National Runner-Up at Finxcelrate, the flagship Finance Case Study Quiz of Udyam Utsav 2026 hosted by IIT Jammu. Qualified through nationwide preliminaries to the on-campus finals, where Team42 represented Bennett University and finished among the country's best teams, competing against premier institutions including IITs and IIMs.",
+  "images": [
+    "assets/images/iit_jammu.JPG"
+  ],
+  "category": "National",
+  "mode": "Offline",
+  "year": "2026",
+  "rank": "National Runner-Up",
+  "prize": "20,000",
+  "teams": "500"
+  },
+  {
+  "title": "The Brain Quest Inter-University Quiz Competition",
+  "organizer": "Amity University Youth Fest 2026",
+  "result": "National Runner-Up",
+  "stat": "National Top 2",
+  "tier": "podium",
+  "alt": "Receiving the National Runner-Up trophy at The Brain Quest Inter-University Quiz Competition during Amity University Youth Fest 2026",
+  "desc": "Secured National Runner-Up at The Brain Quest Inter-University Quiz Competition, conducted by renowned quizmaster Gautam Bose (Greycells) during Amity University Youth Fest 2026. Representing Bennett University, we finished second nationally against leading institutions from across India, narrowly behind the University of Delhi.",
+  "images": [
+    "assets/images/amity_quiz.jpeg"
+  ],
+  "category": "National",
+  "mode": "Offline",
+  "year": "2026",
+  "rank": "National Runner-Up",
+  "prize": "30,000",
+  "teams": "300"
+  },
+  {
     "title": "Indian Navy THINQ Quiz",
     "organizer": "Indian Navy",
     "result": "National 5th",
@@ -348,7 +474,7 @@ const achievements = [
     "organizer": "Indian Navy",
     "result": "National Finalist",
     "stat": "",
-    "tier": "podium",
+    "tier": "signature",
     "alt": "THINQ Navy Quiz",
     "desc": "Participated in the national-level THINQ Quiz conducted by the Indian Navy, reaching the final rounds.",
     "images": [
@@ -1726,6 +1852,18 @@ const certificates = [
 ];
 
 const streamings = [
+  {
+    "videoUrl": "https://www.youtube.com/embed/cwVv2_9v9ps",
+    "title": "3 Techies Quiz",
+    "desc": "Live coverage of the 3 Techies Quiz (3TQ) solo national technology quiz finals.",
+    "platform": "youtube"
+  },
+  {
+    "videoUrl": "https://www.youtube.com/embed/wbcVoLxZW00",
+    "title": "Iconiq Quiz Verse North Zone",
+    "desc": "Regional final streaming of the Iconiq Quiz Verse North Zone.",
+    "platform": "youtube"
+  },
   {
     "videoUrl": "https://www.youtube.com/embed/kJp78cZkMgc",
     "title": "Tata Crucible Campus Quiz",

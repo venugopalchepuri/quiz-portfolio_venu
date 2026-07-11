@@ -412,6 +412,10 @@ function formatCountUpText(text) {
   return text.replace(/\b(\d[\d,]*)\b/g, (match) => {
     const cleanNum = match.replace(/,/g, "");
     if (!isNaN(cleanNum)) {
+      const num = parseInt(cleanNum, 10);
+      if (cleanNum.length === 4 && num >= 1900 && num <= 2100) {
+        return match;
+      }
       return `<span class="count-up" data-target="${cleanNum}">${match}</span>`;
     }
     return match;
@@ -436,10 +440,21 @@ function renderAchievements() {
     const descFormatted = formatCountUpText(item.desc);
     const statFormatted = formatCountUpText(item.stat);
     
+    // Process prize format
+    let prizeFormatted = "";
+    if (item.prize) {
+      let formattedVal = formatCountUpText(item.prize);
+      if (/^\d/.test(item.prize.trim())) {
+        prizeFormatted = `₹${formattedVal}`;
+      } else {
+        prizeFormatted = formattedVal;
+      }
+    }
+    
     const mediaHTML = renderMediaHTML(item);
 
     if (item.tier === "signature" && featuredGrid) {
-      const prizeMeta = item.stat ? `<span><strong>Prize:</strong> ${statFormatted}</span>` : "";
+      const prizeMeta = prizeFormatted ? `<span><strong>Prize:</strong> ${prizeFormatted}</span>` : "";
       const organizerMeta = item.organizer ? `<span><strong>Organizer:</strong> ${item.organizer}</span>` : "";
       
       featuredGrid.insertAdjacentHTML("beforeend", `
@@ -459,7 +474,7 @@ function renderAchievements() {
         </article>
       `);
     } else if (item.tier === "podium" && standardGrid) {
-      const prizeMeta = item.stat ? `<span><strong>Prize:</strong> ${statFormatted}</span>` : "";
+      const prizeMeta = prizeFormatted ? `<span><strong>Prize:</strong> ${prizeFormatted}</span>` : "";
       const organizerMeta = item.organizer ? `<span><strong>Organizer:</strong> ${item.organizer}</span>` : "";
       
       standardGrid.insertAdjacentHTML("beforeend", `
